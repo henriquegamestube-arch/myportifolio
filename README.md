@@ -5,7 +5,7 @@
 Hi, I am Henrique. I have 5+ years working with data, taking messy, high-volume operational data and turning it into systems people can trust: pipelines that reconcile, models that survive duplicated and late data, and dashboards whose numbers trace back to the source. My main focus is Databricks, Machine Learning, AWS, Business Intelligence, Power BI, Informatica PowerCenter, ETL and advanced SQL. Machine learning for me is applied: models, LLMs and automation inside real data workflows, with quality gates and reconciliation. I work across two hard domains in parallel, insurance data operations and healthcare technology.
 
 - Portfolio (English): https://henriquegamestube-arch.github.io/myportifolio/
-- Portfólio (Português): https://henriquegamestube-arch.github.io/myportifolio/pt.html
+- Portfólio (Português): https://henriquegamestube-arch.github.io/myportifolio/?lang=pt
 - Email: henrique_dourado@outlook.com.br
 - LinkedIn: https://www.linkedin.com/in/claudio-henrique-dev
 - Languages: Portuguese (native), English (advanced, C1 conversational), Spanish (B1)
@@ -73,4 +73,4 @@ Every project on the site also goes into the hard part: architecture decisions a
 
 ## Resumo em português
 
-Oi, eu sou o Henrique, Engenheiro de Dados e Analytics Engineer. Tenho mais de 5 anos trabalhando com dados, pegando dados operacionais bagunçados e de alto volume e transformando em sistemas em que as pessoas podem confiar. Meu foco principal é Databricks, Machine Learning, AWS, Business Intelligence, Power BI, Informatica PowerCenter, ETL e SQL avançado. Também trabalho com Spark/PySpark, BigQuery, Python avançado, LLMs, modelagem dimensional, Qlik Sense, Delta Lake, Unity Catalog, Azure, n8n, Supabase, e qualidade e reconciliação de dados. Atuo em paralelo com operações de dados de seguros e tecnologia em saúde. O portfólio completo, com nove projetos em formato problema, solução e resultado, está em https://henriquegamestube-arch.github.io/myportifolio/pt.html. As implementações completas ficam privadas e posso apresentá-las durante processos seletivos.
+Oi, eu sou o Henrique, Engenheiro de Dados e Analytics Engineer. Tenho mais de 5 anos trabalhando com dados, pegando dados operacionais bagunçados e de alto volume e transformando em sistemas em que as pessoas podem confiar. Meu foco principal é Databricks, Machine Learning, AWS, Business Intelligence, Power BI, Informatica PowerCenter, ETL e SQL avançado. Também trabalho com Spark/PySpark, BigQuery, Python avançado, LLMs, modelagem dimensional, Qlik Sense, Delta Lake, Unity Catalog, Azure, n8n, Supabase, e qualidade e reconciliação de dados. Atuo em paralelo com operações de dados de seguros e tecnologia em saúde. O portfólio completo, com nove projetos em formato problema, solução e resultado, está em https://henriquegamestube-arch.github.io/myportifolio/?lang=pt. As implementações completas ficam privadas e posso apresentá-las durante processos seletivos.
