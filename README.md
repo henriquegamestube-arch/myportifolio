@@ -1,8 +1,8 @@
 # Claudio Henrique Cipriano da Silva
 
-**Senior Data Engineer and Analytics Engineer** · Rio de Janeiro, Brazil · Open to remote roles worldwide and relocation with sponsorship
+**Data Engineer and Analytics Engineer** · Rio de Janeiro, Brazil · Open to remote roles worldwide and relocation with sponsorship
 
-Hi, I am Henrique. For five years I have taken messy, high-volume operational data and turned it into systems people can trust: pipelines that reconcile, models that survive duplicated and late data, and dashboards whose numbers trace back to the source. I work across two hard domains in parallel, insurance data operations and healthcare technology, and I use advanced Python and LLMs daily in data and automation workflows.
+Hi, I am Henrique. I have 5+ years working with data, taking messy, high-volume operational data and turning it into systems people can trust: pipelines that reconcile, models that survive duplicated and late data, and dashboards whose numbers trace back to the source. My main focus is Databricks, Machine Learning, AWS, Business Intelligence, Power BI, Informatica PowerCenter, ETL and advanced SQL. Machine learning for me is applied: models, LLMs and automation inside real data workflows, with quality gates and reconciliation. I work across two hard domains in parallel, insurance data operations and healthcare technology.
 
 - Portfolio (English): https://henriquegamestube-arch.github.io/myportifolio/
 - Portfólio (Português): https://henriquegamestube-arch.github.io/myportifolio/pt.html
@@ -18,7 +18,7 @@ Hi, I am Henrique. For five years I have taken messy, high-volume operational da
 | Databricks, Apache Spark, PySpark | 4 |
 | Qlik Sense | 3 |
 
-Everything else in my toolbox: Delta Lake, Unity Catalog, Power Query, Informatica PowerCenter, Erwin, AWS, Azure, Git, n8n, Supabase, Airtable, LLMs, AI-assisted data workflows, data quality gates, reconciliation.
+Main focus: Databricks, Machine Learning, AWS, Business Intelligence, Power BI, Informatica PowerCenter, ETL and advanced SQL. Other important skills I keep visible and in active use: Spark/PySpark, BigQuery, advanced Python, LLMs, dimensional modeling, Qlik Sense, Delta Lake, Unity Catalog, Azure, n8n, Supabase, and data quality and reconciliation. Everything else in my toolbox: Power Query, Erwin, Git, Airtable, AI-assisted data workflows.
 
 ## My main projects
 
@@ -53,6 +53,7 @@ Every project on the site also goes into the hard part: architecture decisions a
 
 ## What I bring that is hard to copy
 
+- **My main focus:** Databricks, Machine Learning, AWS, Business Intelligence, Power BI, Informatica PowerCenter, ETL and advanced SQL, with Spark/PySpark, BigQuery, advanced Python, LLMs, dimensional modeling, Qlik Sense, Delta Lake, Unity Catalog, Azure, n8n, Supabase, and data quality and reconciliation around that core.
 - **I live in two hard domains:** insurance and healthcare, both regulated and unforgiving about wrong numbers, in parallel.
 - **I own the whole path:** pipeline to dashboard in one pair of hands, fewer handoffs and fewer definitions lost in translation.
 - **My numbers arrive with evidence:** quality gates, quarantine with reasons, cross-source matching and a path back to the source.
@@ -60,8 +61,8 @@ Every project on the site also goes into the hard part: architecture decisions a
 
 ## My path so far
 
-- **FOURSYS** · Data Analyst · May 2026 to present (Junior Data Analyst, Apr 2024 to Apr 2026). Insurance data operations: Databricks and Spark pipelines, advanced SQL diagnostics, Power BI reporting, integration analysis and demand queue analytics.
-- **VITAI** · BI and Data Analyst · June 2024 to present. Health technology BI: governed KPIs, dashboards and automation for care and finance decisions.
+- **FOURSYS** · Mid-Level Data Analyst · May 2026 to present (Junior Data Analyst, Apr 2024 to Apr 2026). Insurance data operations: Databricks and Spark pipelines, advanced SQL diagnostics, Power BI reporting, integration analysis and demand queue analytics.
+- **VITAI** · Mid-Level Data Analyst · June 2024 to present. Health technology BI: governed KPIs, dashboards and automation for care and finance decisions.
 - **ECO Sistemas** · BI Analyst · Apr 2023 to Apr 2024 (BI Intern, Oct 2022 to Apr 2023). ETL routines, dimensional models and dashboards that moved reporting from spreadsheets to governed BI.
 
 ## Education and research direction
@@ -72,4 +73,4 @@ Every project on the site also goes into the hard part: architecture decisions a
 
 ## Resumo em português
 
-Oi, eu sou o Henrique, Engenheiro de Dados Sênior e Analytics Engineer. Há 5 anos pego dados operacionais bagunçados e de alto volume e transformo em sistemas em que as pessoas podem confiar, usando Databricks, Spark e PySpark, SQL avançado, Python avançado, BigQuery, modelagem dimensional, Power BI, Qlik Sense e LLMs em fluxos de dados e automação. Atuo em paralelo com operações de dados de seguros e tecnologia em saúde. O portfólio completo, com nove projetos em formato problema, solução e resultado, está em https://henriquegamestube-arch.github.io/myportifolio/pt.html. As implementações completas ficam privadas e posso apresentá-las durante processos seletivos.
+Oi, eu sou o Henrique, Engenheiro de Dados e Analytics Engineer. Tenho mais de 5 anos trabalhando com dados, pegando dados operacionais bagunçados e de alto volume e transformando em sistemas em que as pessoas podem confiar. Meu foco principal é Databricks, Machine Learning, AWS, Business Intelligence, Power BI, Informatica PowerCenter, ETL e SQL avançado. Também trabalho com Spark/PySpark, BigQuery, Python avançado, LLMs, modelagem dimensional, Qlik Sense, Delta Lake, Unity Catalog, Azure, n8n, Supabase, e qualidade e reconciliação de dados. Atuo em paralelo com operações de dados de seguros e tecnologia em saúde. O portfólio completo, com nove projetos em formato problema, solução e resultado, está em https://henriquegamestube-arch.github.io/myportifolio/pt.html. As implementações completas ficam privadas e posso apresentá-las durante processos seletivos.
