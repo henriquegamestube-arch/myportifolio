@@ -1,639 +1,182 @@
 <!DOCTYPE html>
 <html lang="en" data-theme="dark">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Claudio Henrique Cipriano da Silva | Data Analyst and ETL Developer</title>
-<meta name="description" content="Portfolio of Claudio Henrique Cipriano da Silva, Data Analyst and ETL Developer. Databricks, Spark, PySpark, SQL, BigQuery, Power BI. Advanced data projects with measured results.">
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Claudio Henrique Cipriano da Silva | Senior Data Engineer and Analytics Engineer</title><meta name="description" content="Portfolio of Claudio Henrique Cipriano da Silva, Senior Data Engineer and Analytics Engineer. 5 years with Databricks, Spark, PySpark, SQL, BigQuery, dimensional modeling and Power BI. Nine case studies, insurance and healthcare domains.">
+<link rel="alternate" hreflang="en" href="https://henriquegamestube-arch.github.io/myportifolio/">
+<link rel="alternate" hreflang="pt-BR" href="https://henriquegamestube-arch.github.io/myportifolio/pt.html">
 <style>
-:root{
-  --navy:#0b1220; --navy2:#101a2e; --slate:#94a3b8; --slate2:#64748b;
-  --emerald:#34d399; --blue:#7dd3fc; --text:#e8edf5; --muted:#a7b4c8;
-  --card:#121d33; --card2:#0f1830; --border:#22314f; --code-bg:#0a1120;
-  --accent-grad:linear-gradient(120deg,#1e3a5f,#14532d);
-  --shadow:0 10px 30px rgba(2,6,17,.45);
-}
-html[data-theme="light"]{
-  --navy:#eef2f7; --navy2:#e2e9f2; --slate:#475569; --slate2:#64748b;
-  --emerald:#047857; --blue:#0369a1; --text:#12233d; --muted:#41546f;
-  --card:#ffffff; --card2:#f4f7fb; --border:#c9d6e6; --code-bg:#0f1c30;
-  --accent-grad:linear-gradient(120deg,#dbeafe,#d1fae5);
-  --shadow:0 10px 26px rgba(15,35,66,.12);
-}
-*{box-sizing:border-box;margin:0;padding:0}
-html{scroll-behavior:smooth}
-body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,"Helvetica Neue",Arial,sans-serif;background:var(--navy);color:var(--text);line-height:1.65;overflow-x:hidden}
-a{color:var(--blue);text-decoration:none}
-a:hover{text-decoration:underline}
-.wrap{max-width:1080px;margin:0 auto;padding:0 20px;width:100%}
-header{position:sticky;top:0;z-index:50;background:var(--navy2);border-bottom:1px solid var(--border)}
+:root{--bg:#0b1220;--bg2:#101a2e;--text:#eef3fb;--muted:#a9b8cf;--card:#121d33;--card2:#0f1830;--border:#24365a;--emerald:#34d399;--blue:#7dd3fc;--code:#0a1120;--grad:linear-gradient(125deg,#13294b,#0d3b2e 60%,#123);--shadow:0 12px 32px rgba(2,6,17,.45)}
+html[data-theme=light]{--bg:#eef2f7;--bg2:#e3ebf5;--text:#12233d;--muted:#41546f;--card:#fff;--card2:#f4f7fb;--border:#c9d6e6;--emerald:#047857;--blue:#0369a1;--grad:linear-gradient(125deg,#dbeafe,#d1fae5);--shadow:0 10px 26px rgba(15,35,66,.12)}
+*{box-sizing:border-box;margin:0;padding:0}html{scroll-behavior:smooth}
+body{font-family:"Segoe UI",system-ui,-apple-system,Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;overflow-x:hidden}
+a{color:var(--blue);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px;width:100%}
+header{position:sticky;top:0;z-index:50;background:var(--bg2);border-bottom:1px solid var(--border)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 0;flex-wrap:wrap}
-.brand{font-weight:700;font-size:1rem;letter-spacing:.02em;color:var(--text)}
-.brand span{color:var(--emerald)}
-.nav-links{display:flex;gap:16px;flex-wrap:wrap;align-items:center}
-.nav-links a{color:var(--muted);font-size:.92rem}
-.nav-links a:hover{color:var(--text);text-decoration:none}
-.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
-.btn{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 12px;border-radius:999px;cursor:pointer;font-size:.85rem;font-family:inherit}
-.btn:hover{border-color:var(--emerald)}
-.btn.active{background:var(--emerald);color:#06281c;border-color:var(--emerald);font-weight:700}
-html[data-theme="light"] .btn.active{color:#ffffff}
-.hero{background:var(--accent-grad);border-bottom:1px solid var(--border)}
-.hero-inner{display:flex;gap:32px;align-items:center;padding:56px 0 48px;flex-wrap:wrap}
-.hero-photo{width:190px;height:190px;object-fit:cover;border-radius:20px;border:3px solid var(--emerald);box-shadow:var(--shadow);flex:0 0 auto}
-.hero-text{flex:1 1 320px;min-width:260px}
-.hero h1{font-size:2.1rem;line-height:1.2;margin-bottom:6px}
-.hero .title{font-size:1.2rem;color:var(--emerald);font-weight:700;margin-bottom:10px}
-.hero .tagline{color:var(--muted);max-width:620px;margin-bottom:18px}
-.hero-cta{display:flex;gap:10px;flex-wrap:wrap}
-.cta{display:inline-block;padding:9px 18px;border-radius:10px;font-weight:600;font-size:.95rem;border:1px solid var(--border);background:var(--card);color:var(--text)}
-.cta:hover{text-decoration:none;border-color:var(--emerald)}
+.brand{font-weight:800;color:var(--text)}.brand span{color:var(--emerald)}
+.nav-links{display:flex;gap:16px;flex-wrap:wrap;align-items:center}.nav-links a{color:var(--muted);font-size:.92rem}
+.btn{border:1px solid var(--border);background:var(--card);color:var(--text);padding:6px 12px;border-radius:999px;cursor:pointer;font-size:.85rem}
+.btn.active{background:var(--emerald);color:#06281c;font-weight:700;border-color:var(--emerald)}
+.hero{background:var(--grad);border-bottom:1px solid var(--border)}
+.hero-inner{display:flex;gap:34px;align-items:center;padding:60px 0 50px;flex-wrap:wrap}
+.hero-photo{width:200px;height:200px;object-fit:cover;border-radius:22px;border:3px solid var(--emerald);box-shadow:var(--shadow)}
+.hero-text{flex:1 1 340px;min-width:260px}.eyebrow{color:var(--emerald);font-weight:800;letter-spacing:.12em;text-transform:uppercase;font-size:.78rem}
+.hero h1{font-size:2.25rem;line-height:1.15;margin:6px 0}.title{font-size:1.28rem;color:var(--emerald);font-weight:800;margin-bottom:10px}
+.tagline{color:var(--muted);max-width:680px;margin-bottom:18px}
+.cta-row{display:flex;gap:10px;flex-wrap:wrap}.cta{display:inline-block;padding:9px 18px;border-radius:10px;font-weight:700;border:1px solid var(--border);background:var(--card);color:var(--text)}
 .cta.primary{background:var(--emerald);color:#06281c;border-color:var(--emerald)}
-html[data-theme="light"] .cta.primary{color:#ffffff}
-.stats{display:flex;gap:14px;flex-wrap:wrap;margin-top:26px}
-.stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 18px;min-width:130px;flex:1 1 130px}
-.stat b{display:block;font-size:1.5rem;color:var(--emerald)}
-.stat span{color:var(--muted);font-size:.85rem}
-section{padding:52px 0}
-section.alt{background:var(--navy2)}
-h2{font-size:1.6rem;margin-bottom:8px}
-h2 .bar{display:block;width:54px;height:4px;background:var(--emerald);border-radius:2px;margin-top:8px}
-.lead{color:var(--muted);max-width:760px;margin-bottom:22px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:14px;margin-top:28px}
+.stat{background:var(--card);border:1px solid var(--border);border-radius:14px;padding:14px 18px}.stat b{display:block;font-size:1.55rem;color:var(--emerald)}.stat span{color:var(--muted);font-size:.86rem}
+section{padding:54px 0}section.alt{background:var(--bg2)}h2{font-size:1.65rem;margin-bottom:8px}h2 .bar{display:block;width:56px;height:4px;background:var(--emerald);border-radius:2px;margin-top:8px}
+.lead{color:var(--muted);max-width:820px;margin-bottom:22px}.lead p+p{margin-top:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:18px}
 .card{background:var(--card);border:1px solid var(--border);border-radius:16px;padding:22px;box-shadow:var(--shadow)}
-.card h3{font-size:1.08rem;margin-bottom:8px}
-.card p{color:var(--muted);font-size:.95rem}
-.tags{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}
-.tag{font-size:.75rem;padding:3px 10px;border-radius:999px;border:1px solid var(--border);color:var(--blue);background:var(--card2)}
-.skill{margin-bottom:16px}
-.skill-head{display:flex;justify-content:space-between;gap:10px;font-size:.95rem;margin-bottom:5px;flex-wrap:wrap}
-.skill-head span{color:var(--muted)}
+.card h3{font-size:1.1rem;margin-bottom:8px}.card p{color:var(--muted);font-size:.95rem}
+.kicker{font-size:.76rem;font-weight:800;letter-spacing:.1em;text-transform:uppercase;color:var(--blue)}
+.psr{margin-top:12px;display:grid;gap:8px}.psr div{background:var(--card2);border:1px solid var(--border);border-radius:10px;padding:10px 12px;font-size:.92rem;color:var(--muted)}
+.psr b{color:var(--emerald)}
+.tags{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0}.tag{font-size:.76rem;padding:3px 10px;border-radius:999px;border:1px solid var(--border);color:var(--blue);background:var(--card2)}
+.wall{display:flex;gap:9px;flex-wrap:wrap}.wall .tag{font-size:.9rem;padding:7px 14px;font-weight:600}
+.skill{margin-bottom:16px}.skill-head{display:flex;justify-content:space-between;gap:10px;font-size:.95rem;margin-bottom:5px;flex-wrap:wrap}.skill-head span{color:var(--muted)}
 .bar-track{height:9px;border-radius:5px;background:var(--card2);border:1px solid var(--border);overflow:hidden}
-.bar-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--emerald));border-radius:5px;width:0;transition:width 1.1s ease}
-details{margin-top:14px;border-top:1px solid var(--border);padding-top:12px}
-summary{cursor:pointer;color:var(--emerald);font-weight:600;font-size:.92rem}
+.bar-fill{height:100%;background:linear-gradient(90deg,var(--blue),var(--emerald));width:0;transition:width 1.1s ease}
+details{margin-top:14px;border-top:1px solid var(--border);padding-top:12px}summary{cursor:pointer;color:var(--emerald);font-weight:700;font-size:.92rem}
 details ul{margin:10px 0 10px 18px;color:var(--muted);font-size:.92rem}
-details p{margin-top:8px}
-pre{background:var(--code-bg);color:#d7e6f5;border:1px solid var(--border);border-radius:12px;padding:14px;overflow-x:auto;font-size:.8rem;line-height:1.55;margin-top:10px;white-space:pre}
-.note{margin-top:10px;font-size:.85rem;color:var(--slate);font-style:italic}
-.results{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
-.result{font-size:.8rem;background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:5px 10px;color:var(--text)}
-.timeline{border-left:3px solid var(--border);margin-left:8px;padding-left:26px}
-.tl-item{position:relative;margin-bottom:26px}
-.tl-item::before{content:"";position:absolute;left:-35px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--emerald);border:3px solid var(--navy)}
-.tl-item h3{font-size:1.05rem}
-.tl-item .when{color:var(--blue);font-size:.88rem;font-weight:600}
-.tl-item p{color:var(--muted);font-size:.95rem;max-width:720px}
-.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:18px}
-footer{border-top:1px solid var(--border);background:var(--navy2);padding:34px 0;text-align:center;color:var(--muted)}
-footer .links{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin-bottom:12px}
-.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
-.reveal.visible{opacity:1;transform:none}
-@media (max-width:600px){
-  .hero h1{font-size:1.6rem}
-  .hero-photo{width:150px;height:150px}
-  .hero-inner{padding:38px 0 34px;gap:20px}
-  section{padding:38px 0}
-  .card{padding:18px}
-}
-</style>
-</head>
+pre{background:var(--code);color:#d7e6f5;border:1px solid var(--border);border-radius:12px;padding:14px;overflow-x:auto;font-size:.79rem;line-height:1.55;margin-top:10px}
+.note{margin-top:10px;font-size:.85rem;color:var(--muted);font-style:italic}
+.results{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}.result{font-size:.8rem;background:var(--card2);border:1px solid var(--border);border-radius:8px;padding:5px 10px}
+.timeline{border-left:3px solid var(--border);margin-left:8px;padding-left:26px}.tl-item{position:relative;margin-bottom:26px}
+.tl-item::before{content:"";position:absolute;left:-35px;top:6px;width:13px;height:13px;border-radius:50%;background:var(--emerald);border:3px solid var(--bg)}
+.when{color:var(--blue);font-size:.88rem;font-weight:700}.tl-item p{color:var(--muted);max-width:760px}
+.cta-band{background:var(--grad);border:1px solid var(--border);border-radius:20px;padding:34px;text-align:center}
+.cta-band p{color:var(--muted);max-width:680px;margin:8px auto 20px}.cta-band .cta-row{justify-content:center}
+footer{border-top:1px solid var(--border);background:var(--bg2);padding:32px 0;text-align:center;color:var(--muted)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}
+@media(max-width:600px){.hero h1{font-size:1.65rem}.hero-photo{width:150px;height:150px}section{padding:38px 0}.card{padding:18px}}
+</style></head>
 <body>
-<header>
-  <div class="wrap nav">
-    <div class="brand">Claudio Henrique <span>· Data</span></div>
-    <nav class="nav-links">
-      <a href="#about" data-i18n="nav_about">About</a>
-      <a href="#skills" data-i18n="nav_skills">Skills</a>
-      <a href="#projects" data-i18n="nav_projects">Projects</a>
-      <a href="#experience" data-i18n="nav_experience">Experience</a>
-      <a href="#contact" data-i18n="nav_contact">Contact</a>
-    </nav>
-    <div class="controls">
-      <button class="btn active" id="btn-en" onclick="setLang('en')">English</button>
-      <button class="btn" id="btn-pt" onclick="setLang('pt')">Português</button>
-      <button class="btn" id="btn-theme" onclick="toggleTheme()" data-i18n="theme_light">Light</button>
-    </div>
-  </div>
-</header>
+<header><div class="wrap nav"><div class="brand">Claudio Henrique <span>· Data Engineering</span></div>
+<nav class="nav-links"><a href="#about">Who I am</a><a href="#skills">My tools</a><a href="#projects">My projects</a><a href="#advanced">Hard parts</a><a href="#differential">What I bring</a><a href="#experience">My path</a><a href="#contact">Let's talk</a></nav>
+<div><a class="btn" href="pt.html">Português</a> <button class="btn" id="btn-theme" onclick="toggleTheme()">Light</button></div>
+</div></header>
+<div class="hero"><div class="wrap hero-inner">
+<img class="hero-photo" src="assets/henrique.jpg" alt="Claudio Henrique Cipriano da Silva">
+<div class="hero-text"><div class="eyebrow">Rio de Janeiro, Brazil · Open to remote worldwide · Relocation with sponsorship</div>
+<h1>Claudio Henrique Cipriano da Silva</h1><div class="title">Senior Data Engineer &amp; Analytics Engineer</div>
+<p class="tagline">Hi, I am Henrique. I take messy, high-volume operational data and turn it into systems people can actually trust: pipelines that reconcile, models that survive late and duplicated data, and dashboards whose numbers can be traced back to the source. I have spent five years doing this across insurance and healthcare, in Portuguese, English and Spanish.</p>
+<div class="cta-row"><a class="cta primary" href="#projects">See my 9 projects</a><a class="cta" href="#contact">Let's talk</a>
+<a class="cta" href="https://www.linkedin.com/in/claudio-henrique-dev" target="_blank" rel="noopener">LinkedIn</a>
+<a class="cta" href="https://github.com/henriquegamestube-arch" target="_blank" rel="noopener">GitHub</a></div>
+<div class="stats"><div class="stat"><b>5</b><span>years in data, since 2022</span></div><div class="stat"><b>9</b><span>projects with evidence</span></div><div class="stat"><b>2</b><span>domains: insurance and health</span></div><div class="stat"><b>3</b><span>languages: PT, EN, ES</span></div></div></div></div></div>
 
-<div class="hero">
-  <div class="wrap hero-inner">
-    <img class="hero-photo" src="assets/henrique.jpg" alt="Claudio Henrique Cipriano da Silva">
-    <div class="hero-text">
-      <h1>Claudio Henrique Cipriano da Silva</h1>
-      <div class="title" data-i18n="hero_title">Data Analyst and ETL Developer</div>
-      <p class="tagline" data-i18n="hero_tagline">5 years building data platforms and BI products with Databricks, Spark and PySpark, advanced SQL, BigQuery, dimensional modeling, Power BI and Qlik Sense. Rio de Janeiro, Brazil. Open to remote roles worldwide and relocation with sponsorship.</p>
-      <div class="hero-cta">
-        <a class="cta primary" href="#projects" data-i18n="hero_cta_projects">See the projects</a>
-        <a class="cta" href="https://www.linkedin.com/in/claudio-henrique-dev" target="_blank" rel="noopener">LinkedIn</a>
-        <a class="cta" href="https://github.com/henriquegamestube-arch" target="_blank" rel="noopener">GitHub</a>
-        <a class="cta" href="mailto:henrique_dourado@outlook.com.br">henrique_dourado@outlook.com.br</a>
-      </div>
-      <div class="stats">
-        <div class="stat"><b>5</b><span data-i18n="stat_years">years in data</span></div>
-        <div class="stat"><b>6</b><span data-i18n="stat_projects">advanced case studies</span></div>
-        <div class="stat"><b>3</b><span data-i18n="stat_langs">languages: PT, EN, ES</span></div>
-        <div class="stat"><b>100%</b><span data-i18n="stat_tests">projects with test evidence</span></div>
-      </div>
-    </div>
-  </div>
-</div>
+<section id="about"><div class="wrap reveal"><h2>Who I am<span class="bar"></span></h2>
+<div class="lead"><p>Hi, I am Henrique, a senior data engineer and analytics engineer from Rio de Janeiro. Since 2022, I have owned the whole path from a messy source system to the number someone uses to make a decision: ingestion, ETL and ELT pipelines, dimensional models, semantic layers, dashboards, automation and the quality gates that keep the whole chain honest.</p><p>My work runs on two tracks at the same time, and I like it that way. In insurance, I deal with high-volume demand queues, integration problems and reports that have to be right every single day. In healthcare technology, I build governed KPIs and automation for operations where a wrong number is not just an inconvenience, it can affect care. One side taught me enterprise rigor. The other taught me product speed. I bring both to every system I build.</p><p>If I had to explain my engineering style in one sentence, it would be this: I do not trust a number until it can prove where it came from. Invalid rows go to quarantine with a reason, never into a silent drop. Published totals reconcile with source totals. A dashboard metric has an owner, a grain and a formula before it reaches anyone's screen. That may sound strict, but it is what lets people stop arguing about the spreadsheet and start making decisions. I also use advanced Python and LLMs in my daily work, especially to accelerate data workflows, diagnostics and automation, always with the same rule: AI can help me move faster, but the pipeline still has to prove its numbers.</p><p>The next step I am preparing is research. My direction is Data Systems and AI in Health, and I am preparing a PhD application for Fall 2028 in the United States. It is the same question I work on in production today, just at a deeper level: how do we make health and operational data trustworthy enough for real decisions and for AI?</p></div><div class="two"><div class="card"><h3>What I am doing now</h3><p>At Foursys, I work with insurance data operations using Databricks, SQL and Power BI. In parallel, at VITAI, a health technology company, I build governed KPIs, dashboards and automation. Two domains, two rhythms, one habit: understand the operation before touching the model. A lot of the glue work runs on advanced Python, n8n, Supabase, Airtable and LLM-assisted workflows.</p></div><div class="card"><h3>How I like to work</h3><p>I take the problem end to end. I design the model, build the pipeline, ship the dashboard and document the decisions so another engineer can pick it up without needing a meeting with me. I prefer a simple model that scales to a clever one that breaks at the first late file, duplicated event or changed status.</p></div></div></div></section>
 
-<section id="about">
-  <div class="wrap reveal">
-    <h2><span data-i18n="about_h">About</span><span class="bar"></span></h2>
-    <p class="lead" data-i18n="about_lead">I work in data since 2022, building pipelines and BI products that business teams can trust. My day to day covers ETL and ELT engineering, dimensional modeling, data quality gates and executive dashboards, with a strong focus on reconciliation: numbers that prove themselves.</p>
-    <div class="two">
-      <div class="card">
-        <h3 data-i18n="about_now_h">Current roles</h3>
-        <p data-i18n="about_now">Mid-Level Data Analyst at Foursys, supporting insurance data operations with Databricks, SQL and Power BI. In parallel, Mid-Level Data Analyst at VITAI, a health technology company, building BI and automation for healthcare operations.</p>
-      </div>
-      <div class="card">
-        <h3 data-i18n="about_style_h">How I work</h3>
-        <p data-i18n="about_style">Every pipeline ships with quality gates and reconciliation checks. Every dashboard starts from governed definitions. I prefer simple models that scale, measured results over promises, and documentation that another engineer can pick up without a meeting.</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="skills" class="alt"><div class="wrap reveal"><h2>My tools<span class="bar"></span></h2>
+<p class="lead">These are the tools I use to build, fix and put data systems into production. The years are real production time, not course time. The bars show where my depth is greatest, and the wall below is everything else I reach for when the problem asks for it.</p>
+<div class="two"><div><div class="skill"><div class="skill-head"><b>Databricks, Spark, PySpark</b><span>4 years</span></div><div class="bar-track"><div class="bar-fill" data-w="80"></div></div></div><div class="skill"><div class="skill-head"><b>Advanced SQL</b><span>5 years</span></div><div class="bar-track"><div class="bar-fill" data-w="100"></div></div></div><div class="skill"><div class="skill-head"><b>BigQuery</b><span>5 years</span></div><div class="bar-track"><div class="bar-fill" data-w="95"></div></div></div><div class="skill"><div class="skill-head"><b>Advanced Python, Pandas</b><span>5 years</span></div><div class="bar-track"><div class="bar-fill" data-w="90"></div></div></div></div><div><div class="skill"><div class="skill-head"><b>ETL</b><span>5 years</span></div><div class="bar-track"><div class="bar-fill" data-w="100"></div></div></div><div class="skill"><div class="skill-head"><b>Dimensional modeling</b><span>5 years</span></div><div class="bar-track"><div class="bar-fill" data-w="95"></div></div></div><div class="skill"><div class="skill-head"><b>Power BI, DAX, Power Query</b><span>5 years</span></div><div class="bar-track"><div class="bar-fill" data-w="95"></div></div></div><div class="skill"><div class="skill-head"><b>Qlik Sense</b><span>3 years</span></div><div class="bar-track"><div class="bar-fill" data-w="65"></div></div></div></div></div>
+<h3 style="margin:22px 0 12px">Everything else in my toolbox</h3><div class="wall"><span class="tag">Databricks</span><span class="tag">Apache Spark</span><span class="tag">PySpark</span><span class="tag">Delta Lake</span><span class="tag">Unity Catalog</span><span class="tag">SQL</span><span class="tag">BigQuery</span><span class="tag">Python</span><span class="tag">Pandas</span><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Qlik Sense</span><span class="tag">Dimensional Modeling</span><span class="tag">ETL / ELT</span><span class="tag">Informatica PowerCenter</span><span class="tag">Erwin</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Git</span><span class="tag">n8n</span><span class="tag">Supabase</span><span class="tag">Airtable</span><span class="tag">Data Quality Gates</span><span class="tag">Reconciliation</span><span class="tag">LLMs</span><span class="tag">AI-assisted data workflows</span></div></div></section>
 
-<section id="skills" class="alt">
-  <div class="wrap reveal">
-    <h2><span data-i18n="skills_h">Skills</span><span class="bar"></span></h2>
-    <p class="lead" data-i18n="skills_lead">Core stack with years of production experience. Bars show relative depth across the stack.</p>
-    <div class="two">
-      <div>
-        <div class="skill"><div class="skill-head"><b>Databricks, Spark, PySpark</b><span>4 <span data-i18n="years">years</span></span></div><div class="bar-track"><div class="bar-fill" data-w="80"></div></div></div>
-        <div class="skill"><div class="skill-head"><b data-i18n="sk_sql">Advanced SQL</b><span>5 <span data-i18n="years">years</span></span></div><div class="bar-track"><div class="bar-fill" data-w="100"></div></div></div>
-        <div class="skill"><div class="skill-head"><b>BigQuery</b><span>5 <span data-i18n="years">years</span></span></div><div class="bar-track"><div class="bar-fill" data-w="95"></div></div></div>
-        <div class="skill"><div class="skill-head"><b>Python, Pandas</b><span>5 <span data-i18n="years">years</span></span></div><div class="bar-track"><div class="bar-fill" data-w="90"></div></div></div>
-      </div>
-      <div>
-        <div class="skill"><div class="skill-head"><b>ETL / ELT</b><span>5 <span data-i18n="years">years</span></span></div><div class="bar-track"><div class="bar-fill" data-w="100"></div></div></div>
-        <div class="skill"><div class="skill-head"><b data-i18n="sk_dim">Dimensional modeling</b><span>5 <span data-i18n="years">years</span></span></div><div class="bar-track"><div class="bar-fill" data-w="95"></div></div></div>
-        <div class="skill"><div class="skill-head"><b>Power BI, DAX, Power Query</b><span>5 <span data-i18n="years">years</span></span></div><div class="bar-track"><div class="bar-fill" data-w="95"></div></div></div>
-        <div class="skill"><div class="skill-head"><b>Qlik Sense</b><span>3 <span data-i18n="years">years</span></span></div><div class="bar-track"><div class="bar-fill" data-w="65"></div></div></div>
-      </div>
-    </div>
-    <div class="tags">
-      <span class="tag">Delta Lake</span><span class="tag">Informatica PowerCenter</span><span class="tag">Erwin</span><span class="tag">AWS</span><span class="tag">Azure</span><span class="tag">Git</span><span class="tag">n8n</span><span class="tag">Supabase</span><span class="tag" data-i18n="sk_dq">Data quality gates</span><span class="tag" data-i18n="sk_rec">Reconciliation</span>
-    </div>
-  </div>
-</section>
-
-<section id="projects">
-  <div class="wrap reveal">
-    <h2><span data-i18n="proj_h">Advanced projects</span><span class="bar"></span></h2>
-    <p class="lead" data-i18n="proj_lead">Six case studies with architecture, advanced techniques, measured test results and short code excerpts. All projects run on synthetic data. Full implementations stay private and are available on request during hiring processes.</p>
-    <div class="grid">
-
-      <div class="card">
-        <h3>01. <span data-i18n="p1_t">Lakehouse Medallion Pipeline</span></h3>
-        <p data-i18n="p1_d">Production style medallion architecture for insurance claims events with Databricks, Spark and Delta Lake patterns. Invalid rows go to quarantine with machine readable reasons instead of silent drops, and six reconciliation gates guard every run.</p>
-        <div class="tags"><span class="tag">Databricks</span><span class="tag">Spark</span><span class="tag">Delta Lake</span><span class="tag">Python</span></div>
-        <div class="results">
-          <span class="result">5,300 <span data-i18n="p1_r1">bronze events</span></span>
-          <span class="result">213 <span data-i18n="p1_r2">quarantined</span></span>
-          <span class="result">275 <span data-i18n="p1_r3">duplicates removed</span></span>
-          <span class="result">6/6 <span data-i18n="p1_r4">quality checks passed</span></span>
-        </div>
-        <details>
-          <summary data-i18n="see_code">See techniques and code excerpt</summary>
-          <ul>
-            <li data-i18n="p1_x1">Bronze, silver and gold layers with ingestion metadata and typed silver.</li>
-            <li data-i18n="p1_x2">Last delivery wins dedupe for republished status updates.</li>
-            <li data-i18n="p1_x3">Reconciliation gates: bronze equals valid plus quarantine, silver uniqueness, gold matching silver on rows and amounts.</li>
-          </ul>
-          <pre>def validate_event(row: dict) -&gt; str | None:
-    """Return a rejection reason, or None when the row is valid."""
+<section id="projects"><div class="wrap reveal"><h2>My main projects<span class="bar"></span></h2>
+<p class="lead">These nine projects show how I think when the data is duplicated, late, inconsistent, expensive to query or too sensitive to expose. Six are advanced builds on synthetic data, with measured results and code excerpts you can inspect. Three come from real operations, sanitized so no client data appears here. The full implementations stay private, but I can walk through them during a hiring process.</p><div class="grid"><article class="card" id="case-1"><div class="kicker">Lakehouse engineering</div><h3>01. Lakehouse Medallion Pipeline</h3>
+<div class="tags"><span class="tag">Databricks</span><span class="tag">Spark</span><span class="tag">Delta Lake</span><span class="tag">Python</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> Insurance claims events arrive duplicated, late and sometimes invalid. Silent drops make every downstream number impossible to defend.</div><div><b>How I approached it:</b> A production style medallion architecture: bronze with ingestion metadata, typed silver, gold aggregates, quarantine with machine readable rejection reasons, last delivery wins dedupe and six reconciliation gates on every run.</div><div><b>What changed:</b> On synthetic data, every gate passed and gold reconciled with silver on rows and amounts. Bad data becomes visible and countable instead of disappearing.</div></div>
+<div class="results"><span class="result">5,300 bronze events</span><span class="result">213 quarantined</span><span class="result">275 duplicates removed</span><span class="result">6/6 quality checks passed</span></div>
+<details><summary>How I built it, with code</summary><ul><li>Bronze, silver and gold layers with typed silver.</li><li>Reconciliation: bronze equals valid plus quarantine, silver uniqueness, gold matching silver.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Architecture decision: quarantine over silent drops. A rejected row keeps its raw payload, ingestion metadata and a machine readable reason, so reprocessing after a source fix is a replay, not archaeology.</li><li>Idempotency and late data: last delivery wins dedupe on the natural key makes republication safe. A late status update overwrites state without double counting gold aggregates, because gold is rebuilt from typed silver, never incremented blindly.</li><li>At 10x scale: partition silver and gold by event date, use Delta merge for incremental upserts instead of full rewrites, add liquid clustering on claim type and region, and move the six gates into the pipeline as blocking checks with alerting on quarantine rate drift.</li><li><b>One more layer:</b> The part people underestimate is time. Event time, ingestion time and processing time are three different clocks. If I collapse them into one timestamp, a late correction looks like a new claim and a replay quietly rewrites history. Keeping those clocks separate is what makes dedupe, quarantine replay and gold rebuilds explainable.</li></ul><pre>def validate_event(row):
     if not row.get("event_id"):
         return "missing_event_id"
     if row.get("claim_type") not in CLAIM_TYPES:
         return "unknown_claim_type"
-    if row.get("region") not in REGIONS:
-        return "unknown_region"
     amount = row.get("claim_amount")
-    if amount is None:
-        return "missing_claim_amount"
-    if not isinstance(amount, (int, float)) or amount &lt;= 0:
+    if amount is None or amount &lt;= 0:
         return "invalid_claim_amount"
-    return None
-
-def build_silver(bronze):
-    quarantine, valid = [], []
-    for row in bronze:
-        reason = validate_event(row)
-        if reason is None:
-            valid.append(row)
-        else:
-            rejected = dict(row)
-            rejected["_rejection_reason"] = reason
-            quarantine.append(rejected)
-    # Dedupe by event_id: the last delivery wins.
-    by_event = {}
-    for row in valid:
-        by_event[row["event_id"]] = row
-    # ... typing, stats and gold aggregation continue
-    # in the full implementation</pre>
-          <p class="note" data-i18n="excerpt_note">Partial excerpt for review. Full implementation available on request.</p>
-        </details>
-        <p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/01-lakehouse-databricks" target="_blank" rel="noopener" data-i18n="gh_link">Project page on GitHub</a></p>
-      </div>
-
-      <div class="card">
-        <h3>02. <span data-i18n="p2_t">Insurance Operations Analytics</span></h3>
-        <p data-i18n="p2_d">Power BI semantic model for insurance support operations: demand volume, backlog dynamics, aging analysis and SLA tracking over a star schema with a marked date table.</p>
-        <div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span></div>
-        <div class="results">
-          <span class="result" data-i18n="p2_r1">Star schema with marked date table</span>
-          <span class="result" data-i18n="p2_r2">Aging buckets 0 to 30+ days</span>
-          <span class="result" data-i18n="p2_r3">Backlog trend measures</span>
-        </div>
-        <details>
-          <summary data-i18n="see_code">See techniques and code excerpt</summary>
-          <ul>
-            <li data-i18n="p2_x1">Backlog dynamics: opened minus closed per period shows whether the queue grows or drains.</li>
-            <li data-i18n="p2_x2">Filter context discipline with CALCULATE and explicit status sets, correct under every slicer.</li>
-            <li data-i18n="p2_x3">Time intelligence: month to date, previous month and year over year on the marked date table.</li>
-          </ul>
-          <pre>Demands Open =
+    return None  # valid rows continue to silver</pre><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details><p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/01-lakehouse-databricks" target="_blank" rel="noopener">Open the project on GitHub</a></p></article><article class="card" id="case-2"><div class="kicker">Semantic modeling and DAX</div><h3>02. Insurance Operations Analytics</h3>
+<div class="tags"><span class="tag">Power BI</span><span class="tag">DAX</span><span class="tag">Power Query</span><span class="tag">Star schema</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> Support operations in insurance run on high volume demand queues. Without governed definitions, backlog, aging and SLA numbers change depending on who filters the report.</div><div><b>How I approached it:</b> A Power BI semantic model over a star schema with a marked date table: backlog dynamics, aging buckets, SLA attainment and time intelligence measures with strict filter context discipline.</div><div><b>What changed:</b> One governed version of the operation: whether the queue grows or drains, where demands age, and how SLA behaves under every slicer.</div></div>
+<div class="results"><span class="result">Star schema, marked date table</span><span class="result">Aging buckets 0 to 30+ days</span><span class="result">Backlog trend measures</span></div>
+<details><summary>How I built it, with code</summary><ul><li>Backlog dynamics: opened minus closed per period.</li><li>CALCULATE with explicit status sets, correct under every slicer.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Semantic layer design: one star schema, one marked date table, measures defined once. Report authors compose measures, they never rewrite business logic inside visuals.</li><li>DAX discipline: explicit status sets inside CALCULATE, iterator functions only over filtered fact slices, and time intelligence anchored on the marked date table so month to date and year over year stay correct under any slicer combination.</li><li>At 10x scale: aggregate tables for the executive grain, incremental refresh by period, and a calculation group for period comparisons instead of duplicating measures. Backlog and aging stay at demand grain, because aging cannot be pre-aggregated without lying.</li><li><b>One more layer:</b> The subtle part is that backlog is semi-additive. I can sum open demands across teams at a point in time, but I cannot sum daily backlog across days and call it workload. The model has to respect stock, flow and aging as different mathematical objects, or the dashboard will produce confident nonsense under perfectly normal slicers.</li></ul><pre>Demands Open =
 CALCULATE (
     [Demands Opened],
     fct_support_demands[status] IN { "Open", "In Progress", "Waiting" }
-)
-
-Avg Age Days Open =
-AVERAGEX (
-    FILTER (
-        fct_support_demands,
-        fct_support_demands[status] IN { "Open", "In Progress", "Waiting" }
-    ),
-    DATEDIFF ( fct_support_demands[opened_date], TODAY (), DAY )
-)
-
-// ... SLA attainment, backlog trend and time intelligence
-// measures continue in the full implementation</pre>
-          <p class="note" data-i18n="excerpt_note">Partial excerpt for review. Full implementation available on request.</p>
-        </details>
-        <p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/02-powerbi-insurance-analytics" target="_blank" rel="noopener" data-i18n="gh_link">Project page on GitHub</a></p>
-      </div>
-
-      <div class="card">
-        <h3>03. <span data-i18n="p3_t">SQL Optimization and Data Quality Toolkit</span></h3>
-        <p data-i18n="p3_d">Production style SQL patterns exercised against a deliberately messy synthetic sales dataset, with assertions on every result. The toolkit proves the patterns and measures their effect.</p>
-        <div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag" data-i18n="p3_tag">Data quality</span></div>
-        <div class="results">
-          <span class="result">1,353 <span data-i18n="p3_r1">raw rows to 1,203 clean</span></span>
-          <span class="result">295 <span data-i18n="p3_r2">customers matched</span></span>
-          <span class="result" data-i18n="p3_r3">All assertions passed</span></div>
-        <details>
-          <summary data-i18n="see_code">See techniques and code excerpt</summary>
-          <ul>
-            <li data-i18n="p3_x1">ROW_NUMBER dedupe with deterministic tie breaker.</li>
-            <li data-i18n="p3_x2">Cross-source reconciliation between CRM and ERP bases with full classification.</li>
-            <li data-i18n="p3_x3">Window functions, recursive CTEs and repeatable data quality audits.</li>
-          </ul>
-          <pre>WITH ranked AS (
-    SELECT *,
-           ROW_NUMBER() OVER (
-               PARTITION BY order_id
-               ORDER BY updated_at DESC, record_id DESC
-           ) AS rn
-    FROM sales_raw
-)
+)</pre><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details><p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/02-powerbi-insurance-analytics" target="_blank" rel="noopener">Open the project on GitHub</a></p></article><article class="card" id="case-3"><div class="kicker">SQL engineering</div><h3>03. SQL Optimization and Data Quality Toolkit</h3>
+<div class="tags"><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Data quality</span><span class="tag">Reconciliation</span><span class="tag">LLMs</span><span class="tag">AI-assisted data workflows</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> Real sales and customer bases arrive messy: duplicates, conflicting updates and CRM versus ERP records that do not match. Ad hoc cleaning scripts cannot be audited or repeated.</div><div><b>How I approached it:</b> Production style SQL patterns exercised against a deliberately messy synthetic dataset with assertions on every result: ROW_NUMBER dedupe with deterministic tie breaker, cross-source reconciliation with full classification, window functions, recursive CTEs and repeatable quality audits.</div><div><b>What changed:</b> The toolkit proves each pattern and measures its effect, so the same checks can run on every load instead of living in someone's notebook.</div></div>
+<div class="results"><span class="result">1,353 raw rows to 1,203 clean</span><span class="result">295 customers matched</span><span class="result">All assertions passed</span></div>
+<details><summary>How I built it, with code</summary><ul><li>Deterministic dedupe and full match classification.</li><li>Repeatable audits instead of one-off fixes.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Determinism as a contract: dedupe tie breakers are explicit (updated_at, then record_id), so two runs over the same input always produce the same clean table. Nondeterministic cleaning is how audits fail.</li><li>Reconciliation strategy: cross-source matching classifies every record (matched, only in CRM, only in ERP, conflicting attributes) instead of reporting a single match rate. The classification is the deliverable, because each class has a different owner and fix.</li><li>At 10x scale: push the audits into set based SQL with window functions over partitioned tables, sample based profiling for exploratory checks, and full scans reserved for the blocking gates. Assertions become a versioned test suite that runs on every load.</li><li><b>One more layer:</b> Entity matching is where this gets genuinely hard. A deterministic key match is only the easy layer. Below it sit survivorship rules: which source wins for each attribute, what counts as a conflict, and when two records are the same customer with different spellings rather than two customers. I classify those cases instead of hiding them inside one match percentage.</li></ul><pre>WITH ranked AS (
+  SELECT *, ROW_NUMBER() OVER (
+    PARTITION BY order_id
+    ORDER BY updated_at DESC, record_id DESC) AS rn
+  FROM sales_raw)
 SELECT COUNT(*) AS raw_rows,
-       SUM(CASE WHEN rn = 1 THEN 1 ELSE 0 END) AS deduped_rows,
-       SUM(CASE WHEN rn &gt; 1 THEN 1 ELSE 0 END) AS duplicates_removed
-FROM ranked
-
--- The cleaned table then feeds reconciliation, window
--- function analytics and the data quality audit suite.</pre>
-          <p class="note" data-i18n="excerpt_note">Partial excerpt for review. Full implementation available on request.</p>
-        </details>
-        <p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/03-sql-optimization-quality" target="_blank" rel="noopener" data-i18n="gh_link">Project page on GitHub</a></p>
-      </div>
-
-      <div class="card">
-        <h3>04. <span data-i18n="p4_t">BigQuery ELT with Cost-Aware Modeling</span></h3>
-        <p data-i18n="p4_d">ELT pipeline that lands raw orders in BigQuery and builds a governed star schema with SQL: staging dedupe, conformed dimensions with surrogate keys, a partitioned and clustered fact, and a daily sales mart.</p>
-        <div class="tags"><span class="tag">BigQuery</span><span class="tag">SQL</span><span class="tag">Python</span></div>
-        <div class="results">
-          <span class="result">4,200 <span data-i18n="p4_r1">raw orders</span></span>
-          <span class="result">3,975 <span data-i18n="p4_r2">after staging</span></span>
-          <span class="result">1,618 <span data-i18n="p4_r3">mart rows</span></span>
-          <span class="result" data-i18n="p4_r4">Revenue reconciliation matched</span>
-        </div>
-        <details>
-          <summary data-i18n="see_code">See techniques and code excerpt</summary>
-          <ul>
-            <li data-i18n="p4_x1">Cost-aware physical design: fact partitioned by order_date and clustered by region and channel, so BI queries scan a small fraction of the table.</li>
-            <li data-i18n="p4_x2">Surrogate keys generated in SQL keep the fact narrow and joins fast.</li>
-            <li data-i18n="p4_x3">Mart revenue reconciled back against the staged layer on every run.</li>
-          </ul>
-          <pre>CREATE OR REPLACE TABLE `{{PROJECT}}.{{DATASET}}.stg_orders` AS
-WITH ranked AS (
-  SELECT
-    *,
-    ROW_NUMBER() OVER (
-      PARTITION BY order_id
-      ORDER BY updated_at DESC
-    ) AS rn
-  FROM `{{PROJECT}}.{{DATASET}}.raw_orders`
-)
-SELECT
-  order_id,
-  customer_id,
-  DATE(order_date) AS order_date,
-  region,
-  channel,
-  product_id,
-  quantity * unit_price AS line_amount
-FROM ranked
-WHERE rn = 1
-  AND quantity &gt; 0
-  AND unit_price IS NOT NULL
-  AND unit_price &gt; 0;
-
-CREATE OR REPLACE TABLE `{{PROJECT}}.{{DATASET}}.fct_orders`
+  SUM(CASE WHEN rn = 1 THEN 1 ELSE 0 END) AS deduped_rows
+FROM ranked</pre><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details><p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/03-sql-optimization-quality" target="_blank" rel="noopener">Open the project on GitHub</a></p></article><article class="card" id="case-4"><div class="kicker">Cloud ELT and cost</div><h3>04. BigQuery ELT with Cost-Aware Modeling</h3>
+<div class="tags"><span class="tag">BigQuery</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Dimensional modeling</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> Landing raw orders in a warehouse is easy. Keeping BI queries fast and cheap while revenue still reconciles is the engineering problem.</div><div><b>How I approached it:</b> An ELT pipeline that builds a governed star schema in SQL: staging dedupe, conformed dimensions with surrogate keys, a fact partitioned by order_date and clustered by region and channel, and a daily sales mart.</div><div><b>What changed:</b> BI queries scan a small fraction of the fact, and mart revenue reconciles back against the staged layer on every run.</div></div>
+<div class="results"><span class="result">4,200 raw orders</span><span class="result">3,975 after staging</span><span class="result">1,618 mart rows</span><span class="result">Revenue reconciliation matched</span></div>
+<details><summary>How I built it, with code</summary><ul><li>Partition pruning and clustering for cost control.</li><li>Surrogate keys keep the fact narrow and joins fast.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Cost engineering: partition by order_date and cluster by region and channel matches the BI access pattern, so a dashboard query prunes to a small slice instead of scanning the fact. Physical design follows the questions, not the source layout.</li><li>Modeling trade-off: surrogate keys and conformed dimensions cost a join at load time and pay it back on every query, with narrow facts, stable keys when source ids change, and one definition of customer and product across marts.</li><li>At 10x scale: materialized daily mart for executives, partition expiration for raw landing, clustering keys reviewed against actual query history, and revenue reconciliation kept as a blocking gate even when the pipeline becomes incremental.</li><li><b>One more layer:</b> Partitioning is not free either. Too coarse and every query scans too much. Too fine and metadata, small files and partition management start eating the savings. I choose partition and cluster keys from the questions the business actually asks, then watch query history because access patterns drift as new dashboards appear.</li></ul><pre>CREATE OR REPLACE TABLE `{{PROJECT}}.{{DATASET}}.fct_orders`
 PARTITION BY order_date
 CLUSTER BY region, channel
-AS
-SELECT
-  s.order_id,
-  s.order_date,
-  c.customer_key,
-  p.product_key,
-  s.region,
-  s.channel,
-  s.line_amount
-FROM `{{PROJECT}}.{{DATASET}}.stg_orders` s
-JOIN `{{PROJECT}}.{{DATASET}}.dim_customer` c
-  ON c.customer_id = s.customer_id
--- ... product join, daily mart and reconciliation
--- continue in the full implementation</pre>
-          <p class="note" data-i18n="excerpt_note">Partial excerpt for review. Full implementation available on request.</p>
-        </details>
-        <p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/04-bigquery-elt" target="_blank" rel="noopener" data-i18n="gh_link">Project page on GitHub</a></p>
-      </div>
-
-      <div class="card">
-        <h3>05. <span data-i18n="p5_t">Qlik Sense Sales and Operations App</span></h3>
-        <p data-i18n="p5_d">Qlik Sense application model for sales and operations KPIs: one fact table, conformed dimensions, a master calendar generated in script, and governed mapping tables so labels stay consistent across every sheet.</p>
-        <div class="tags"><span class="tag">Qlik Sense</span><span class="tag" data-i18n="p5_tag1">Data modeling</span><span class="tag">Set analysis</span></div>
-        <div class="results">
-          <span class="result" data-i18n="p5_r1">Governed labels with ApplyMap</span>
-          <span class="result" data-i18n="p5_r2">Master calendar in script</span>
-          <span class="result" data-i18n="p5_r3">No synthetic keys</span>
-        </div>
-        <details>
-          <summary data-i18n="see_code">See techniques and code excerpt</summary>
-          <ul>
-            <li data-i18n="p5_x1">Mapping tables translate raw codes at load time with an explicit Unknown fallback instead of silent nulls.</li>
-            <li data-i18n="p5_x2">Set analysis KPIs for current period, previous period and year to date over the master calendar.</li>
-            <li data-i18n="p5_x3">Single purpose keys avoid synthetic keys and circular references.</li>
-          </ul>
-          <pre>// Mapping tables: governed labels in one place
-
-MapStatusGroup:
+AS SELECT s.order_id, s.order_date,
+  c.customer_key, p.product_key, s.line_amount
+FROM stg_orders s
+JOIN dim_customer c ON c.customer_id = s.customer_id</pre><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details><p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/04-bigquery-elt" target="_blank" rel="noopener">Open the project on GitHub</a></p></article><article class="card" id="case-5"><div class="kicker">Associative BI</div><h3>05. Qlik Sense Sales and Operations App</h3>
+<div class="tags"><span class="tag">Qlik Sense</span><span class="tag">Set analysis</span><span class="tag">Data modeling</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> In Qlik Sense, ungoverned labels, synthetic keys and circular references quietly break KPIs and make every sheet tell a different story.</div><div><b>How I approached it:</b> One fact table, conformed dimensions, a master calendar generated in script and governed mapping tables with an explicit Unknown fallback, plus set analysis KPIs for current, previous and year to date periods.</div><div><b>What changed:</b> Consistent labels across every sheet, no synthetic keys, and period comparisons that behave the same everywhere in the app.</div></div>
+<div class="results"><span class="result">Governed labels with ApplyMap</span><span class="result">Master calendar in script</span><span class="result">No synthetic keys</span></div>
+<details><summary>How I built it, with code</summary><ul><li>Mapping tables translate raw codes at load time.</li><li>Single purpose keys avoid synthetic keys.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Associative model design: one fact, conformed dimensions and single purpose keys. Synthetic keys and circular references are treated as defects, because they make selection behavior unpredictable for users.</li><li>Governance in script: mapping tables translate raw codes at load time with an explicit Unknown fallback. Labels are governed in one place, so a renamed status updates every sheet at once and unmapped codes surface instead of vanishing.</li><li>At 10x scale: incremental QVD style loads by period, optimized fact storage, and set analysis expressions standardized as master measures so period logic is written once and reused across sheets.</li><li><b>One more layer:</b> The associative model rewards discipline and punishes shortcuts. A many-to-many relationship squeezed into the wrong key does not fail loudly. It changes selection behavior in ways users feel as random. I would rather model the bridge explicitly and keep every key with one job than debug a synthetic key in production.</li></ul><pre>MapStatusGroup:
 MAPPING LOAD * INLINE [
-    status, status_group
-    Open, Open
-    In Progress, Open
-    Waiting, Open
-    Resolved, Closed
-    Closed, Closed
-];
-
-MapRegionName:
-MAPPING LOAD * INLINE [
-    region_code, region_name
-    N, North
-    NE, Northeast
-    C, Central
-    SE, Southeast
-    S, South
-];
-
-FactOrders:
-LOAD
-    order_id,
-    customer_id,
-    Date(order_date) AS order_date,
-    Year(order_date) AS order_year,
-    Month(order_date) AS order_month,
-    region_code,
-    ApplyMap('MapRegionName', region_code, 'Unknown') AS region,
-    // ... measures, dimensions and master calendar
-    // continue in the full implementation</pre>
-          <p class="note" data-i18n="excerpt_note">Partial excerpt for review. Full implementation available on request.</p>
-        </details>
-        <p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/05-qlik-sense-bi" target="_blank" rel="noopener" data-i18n="gh_link">Project page on GitHub</a></p>
-      </div>
-
-      <div class="card">
-        <h3>06. <span data-i18n="p6_t">Healthcare BI Case</span></h3>
-        <p data-i18n="p6_d">Governed KPI framework for a healthcare operation, designed privacy first: indicators defined at aggregate grain, computed on pseudonymized keys where patient level linkage is needed, and published without identifiers or clinical free text.</p>
-        <div class="tags"><span class="tag" data-i18n="p6_tag1">BI modeling</span><span class="tag" data-i18n="p6_tag2">KPI governance</span><span class="tag" data-i18n="p6_tag3">Privacy by design</span></div>
-        <div class="results">
-          <span class="result" data-i18n="p6_r1">Access, quality and finance in one frame</span>
-          <span class="result" data-i18n="p6_r2">Aggregate-only publication</span>
-        </div>
-        <details>
-          <summary data-i18n="see_code">See techniques and code excerpt</summary>
-          <ul>
-            <li data-i18n="p6_x1">Every KPI carries an owner area, a grain, a formula sketch and a privacy note.</li>
-            <li data-i18n="p6_x2">Return within 30 days computed on pseudonymized keys and published as an aggregate rate only.</li>
-            <li data-i18n="p6_x3">Documentation completeness from field presence flags only, never clinical free text.</li>
-          </ul>
-          <pre>KPI framework (excerpt)
-
-Appointment lead time | Access | encounter
-  median(encounter_date - booking_date)
-  Aggregated by unit and period
-
-No show rate | Access | encounter
-  missed appointments / scheduled appointments
-  Aggregated only
-
-Return within 30 days | Quality | patient, pseudonymized
+  status, status_group
+  Open, Open
+  In Progress, Open
+  Resolved, Closed
+];</pre><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details><p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/05-qlik-sense-bi" target="_blank" rel="noopener">Open the project on GitHub</a></p></article><article class="card" id="case-6"><div class="kicker">Health data governance</div><h3>06. Healthcare BI Case</h3>
+<div class="tags"><span class="tag">KPI governance</span><span class="tag">Privacy by design</span><span class="tag">BI modeling</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> Healthcare operations need access, quality and finance indicators, but patient level data cannot leak into dashboards, exports or free text fields.</div><div><b>How I approached it:</b> A governed KPI framework designed privacy first: every indicator carries an owner area, grain, formula sketch and privacy note. Patient level linkage uses pseudonymized keys and publication is aggregate only.</div><div><b>What changed:</b> Access, quality and finance in one frame that management can use daily without exposing identifiers or clinical free text.</div></div>
+<div class="results"><span class="result">Access, quality and finance in one frame</span><span class="result">Aggregate-only publication</span></div>
+<details><summary>How I built it, with code</summary><ul><li>Return within 30 days on pseudonymized keys, published as a rate.</li><li>Documentation completeness from presence flags only.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Privacy by design: indicators are defined at aggregate grain first. Patient level linkage exists only inside the computation, on pseudonymized keys, and never reaches a dashboard, export or free text field.</li><li>Data contract for KPIs: every indicator carries owner area, grain, formula sketch and privacy note before it is built. A KPI without a contract does not ship, which prevents definition drift between access, quality and finance views.</li><li>At 10x scale: the same contract pattern extends to new units and indicators without redesign, aggregate publication keeps exposure flat as volume grows, and completeness checks stay on presence flags instead of clinical content.</li><li><b>One more layer:</b> Small numbers need special care in health data. An aggregate can still expose people when a unit, period or cohort gets too small, and a rate without a clear denominator can mislead even when privacy is safe. I define cohort windows, denominators and publication grain together, because privacy and statistical honesty are the same design conversation.</li></ul><pre>Return within 30 days | Quality | patient, pseudonymized
   patients with a new encounter within 30 days
   / patients with an encounter
-  Published as aggregate rate only
+  Published as aggregate rate only</pre><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details><p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/06-healthcare-bi-case" target="_blank" rel="noopener">Open the project on GitHub</a></p></article><article class="card" id="case-7"><div class="kicker">Real operations, sanitized</div><h3>07. Support Operations Demand Analytics</h3>
+<div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">Databricks</span><span class="tag">Operations analytics</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> In insurance support operations, demand queues move fast and age quietly. Managers need to know what is stuck, for how long, with whom, and whether the backlog is growing, without trusting spreadsheet snapshots.</div><div><b>How I approached it:</b> Demand analytics built on the operation's own data: backlog and aging views, throughput by team and demand type, SLA oriented cuts and daily monitoring pages that turn queue movement into a routine management ritual. Client data and internal system details stay out of this public description.</div><div><b>What changed:</b> A shared, daily view of the queue: stuck demands surface early, aging stops being invisible, and prioritization conversations start from the same numbers.</div></div>
+<div class="results"><span class="result">Backlog, aging and SLA views</span><span class="result">Daily queue monitoring</span><span class="result">Sanitized real world case</span></div>
+<details><summary>How I built it, with code</summary><ul><li>Aging buckets and queue dynamics over high volume demands.</li><li>Definitions governed once, reused by every view.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Operational analytics design: backlog is a stock, throughput is a flow, aging is a distribution. Mixing the three in one chart is the classic operations reporting error, so each gets its own governed view and definition.</li><li>Failure handling in reporting: late status updates and reopened demands are modeled explicitly, so yesterday's numbers can be explained instead of silently changing. Daily monitoring pages are built for the management ritual, not for decoration.</li><li>At 10x scale: demand grain history with snapshot discipline for trend reconstruction, incremental loads by movement date, and exception views that list the oldest stuck demands first, because managers act on lists, not averages.</li><li><b>One more layer:</b> Queue analytics also has to model the SLA clock honestly. Reopened demands, transfers between teams and waiting states can pause, reset or split that clock depending on the operation rule. If the model only stores the current status, yesterday becomes impossible to reconstruct and every SLA dispute turns into opinion.</li></ul><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details></article><article class="card" id="case-8"><div class="kicker">Health tech BI and automation</div><h3>08. Healthcare BI and Automation</h3>
+<div class="tags"><span class="tag">Power BI</span><span class="tag">SQL</span><span class="tag">n8n</span><span class="tag">Supabase</span><span class="tag">Automation</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> A health technology operation generates data across care, scheduling and finance. When KPIs live in manual spreadsheets, every meeting starts by arguing about the number instead of deciding.</div><div><b>How I approached it:</b> Governed KPI models and dashboards for operations and management, combined with workflow automation using tools such as n8n and Supabase to remove repetitive manual steps around data collection and distribution.</div><div><b>What changed:</b> Management reads one governed version of performance, and the team spends its time on analysis and care operations instead of assembling reports by hand.</div></div>
+<div class="results"><span class="result">Governed healthcare KPIs</span><span class="result">Automation around BI delivery</span><span class="result">Sanitized real world case</span></div>
+<details><summary>How I built it, with code</summary><ul><li>KPI definitions with owner, grain and formula.</li><li>Automation as part of the data product, not an afterthought.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Product thinking in BI: governed KPIs with owner, grain and formula, published on a cadence the operation actually uses. A dashboard nobody opens on Monday morning is inventory, not a product.</li><li>Automation as part of the data product: workflow automation removes the manual steps around collection and distribution, with the same care as pipeline code, because a broken manual step breaks the KPI just as surely as a broken query.</li><li>At 10x scale: one KPI contract pattern reused across units, automation monitored like a pipeline with failure alerts, and privacy rules from the healthcare BI case applied before any new indicator reaches management.</li><li><b>One more layer:</b> Automation fails in boring ways that still break the KPI: an expired token, a retry that sends twice, a form field that changes name, a workflow that succeeds halfway. I treat idempotency, retries, permissions and failure alerts as part of the data product, with a human fallback when the operation cannot wait for a perfect fix.</li></ul><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details></article><article class="card" id="case-9"><div class="kicker">Data quality engineering</div><h3>09. Data Quality and Reconciliation Framework</h3>
+<div class="tags"><span class="tag">Data quality</span><span class="tag">Reconciliation</span><span class="tag">SQL</span><span class="tag">Python</span><span class="tag">Unity Catalog</span></div>
+<div class="psr"><div><b>The problem I was solving:</b> Pipelines rarely fail loudly. They drift: a source changes format, duplicates slip in, totals stop matching. Without gates, the first person to notice is the executive reading the dashboard.</div><div><b>How I approached it:</b> A reusable framework pattern applied across my pipelines: validation gates with explicit rejection reasons, quarantine instead of silent drops, cross-source matching with full classification, and reconciliation checks that must pass before gold data is published.</div><div><b>What changed:</b> Bad data becomes a countable, owned problem at load time, and published numbers carry evidence that they reconcile with their sources.</div></div>
+<div class="results"><span class="result">Gates before publication</span><span class="result">Quarantine with reasons</span><span class="result">Cross-source matching</span></div>
+<details><summary>How I built it, with code</summary><ul><li>Bronze equals valid plus quarantine, always.</li><li>Every published aggregate traces back to its source totals.</li></ul><h4 style="margin-top:14px">The hard part: decisions, trade-offs and 10x scale</h4><ul><li>Gate design: checks are blocking or advisory, never decorative. Bronze equals valid plus quarantine, silver keys are unique, gold totals match silver. If a blocking gate fails, publication stops and the failure is owned, not discovered by executives.</li><li>Testing strategy: assertions run on every load, quarantine reasons are enumerated and countable, and cross-source matching classifies every record so each failure class has an owner and a fix path.</li><li>At 10x scale: gates move into the pipeline definition with quarantine rate monitoring and drift alerts, contracts are versioned with the source teams, and reconciliation evidence is stored per run so any published number can be traced to its checks.</li><li><b>One more layer:</b> The governance layer is what keeps this from becoming nine unrelated checks. Contracts need versions, checks need severity, and every run needs lineage: which source version arrived, which rules ran, what was quarantined and who owns each failure class. Without that metadata, reconciliation is a result. With it, reconciliation becomes evidence.</li></ul><pre>-- Publication gate: gold only ships when totals reconcile
+SELECT CASE
+  WHEN bronze_rows = valid_rows + quarantined_rows
+   AND gold_amount = silver_amount
+  THEN 'PASS' ELSE 'BLOCK PUBLICATION' END AS gate_result</pre><p class="note">A small excerpt, just to show the shape of the solution. I can present the full implementation during a hiring process.</p></details></article></div></div></section>
 
-Billing rejection rate | Finance | billing item
-  rejected items / submitted items
-  Aggregated only</pre>
-          <p class="note" data-i18n="excerpt_note">Partial excerpt for review. Full implementation available on request.</p>
-        </details>
-        <p style="margin-top:12px"><a href="https://github.com/henriquegamestube-arch/myportifolio/tree/main/projects/06-healthcare-bi-case" target="_blank" rel="noopener" data-i18n="gh_link">Project page on GitHub</a></p>
-      </div>
+<section id="advanced" class="alt"><div class="wrap reveal"><h2>The hard parts I like solving<span class="bar"></span></h2>
+<p class="lead">This is the part of the job I enjoy most: the patterns that separate a pipeline that merely runs from a system that stays correct when volume grows, sources change and people start depending on it. Each pattern points to the projects above where you can see it in action.</p><div class="grid"><div class="card"><h3>Medallion architecture with Delta patterns</h3><p>I build bronze, silver and gold layers, typed silver, quarantine with machine readable reasons and gold rebuilt from silver so late data never double counts. Cases 01 and 09.</p></div><div class="card"><h3>Deduplication strategies</h3><p>I use last delivery wins on natural keys for republication safety, ROW_NUMBER with deterministic tie breakers for auditable cleaning. Same input, same output, every run. Cases 01, 03 and 04.</p></div><div class="card"><h3>Partition and cluster cost design</h3><p>I let physical design follow the BI access pattern: partition by date, cluster by the filter dimensions, prune everything else. Cost is an architecture decision, not a surprise invoice. Case 04.</p></div><div class="card"><h3>DAX filter context discipline</h3><p>I keep explicit status sets, iterators only over filtered slices, time intelligence anchored on a marked date table. Measures defined once in the semantic layer, composed everywhere. Cases 02 and 07.</p></div><div class="card"><h3>Set analysis and associative modeling</h3><p>I model one fact, conformed dimensions, governed mapping tables with Unknown fallback, master calendar in script and period logic as reusable master measures. Case 05.</p></div><div class="card"><h3>Quality gates and reconciliation</h3><p>I separate blocking from advisory checks, quarantine instead of silent drops, cross-source matching with full classification and stored evidence per run. Cases 03 and 09.</p></div><div class="card"><h3>Privacy by design in health data</h3><p>I start at aggregate grain, pseudonymized keys only inside the computation, KPI contracts with owner, grain, formula and privacy note before anything ships. Cases 06 and 08.</p></div><div class="card"><h3>Data contracts and governance</h3><p>I govern definitions once and reused: KPI contracts, governed labels, conformed dimensions and semantic measures. One definition of the number, everywhere it appears. Cases 02, 05, 06 and 08.</p></div></div></div></section>
 
-    </div>
-  </div>
-</section>
+<section id="differential"><div class="wrap reveal"><h2>What I bring that is hard to copy<span class="bar"></span></h2>
+<div class="grid"><div class="card"><h3>I live in two hard domains</h3><p>Insurance and healthcare are both regulated, data heavy and unforgiving about wrong numbers. I work in both at the same time: high-volume queues and integration diagnostics on one side, governed KPIs and privacy-first design on the other. That combination is rare, and it shapes how carefully I build.</p></div><div class="card"><h3>I own the whole path</h3><p>From pipeline to dashboard, it stays in one pair of hands: ingestion, modeling, semantic layer, visualization and automation. Fewer handoffs means fewer definitions lost in translation, and when a number looks wrong, I know exactly where to look.</p></div><div class="card"><h3>My numbers arrive with evidence</h3><p>Quality gates, quarantine with reasons and cross-source matching are built into every pipeline I ship. I do not hand over a value and ask people to trust me. I hand over the value, the checks behind it and the path back to the source.</p></div><div class="card"><h3>Advanced Python, LLMs and international work</h3><p>Advanced Python is part of my daily toolkit, and I use LLMs in data and automation workflows with n8n, Supabase and Airtable. I work in advanced English at C1 conversational level, Spanish B1 and native Portuguese. I am open to remote roles worldwide and relocation with sponsorship, and I invoice as a Brazilian MEI contractor when a role needs it.</p></div></div></div></section>
 
-<section id="experience" class="alt">
-  <div class="wrap reveal">
-    <h2><span data-i18n="exp_h">Experience</span><span class="bar"></span></h2>
-    <div class="timeline">
-      <div class="tl-item">
-        <h3>FOURSYS · <span data-i18n="exp_foursys_t">Mid-Level Data Analyst</span></h3>
-        <div class="when" data-i18n="exp_foursys_w">May 2026 to present (Junior Data Analyst, Apr 2024 to Apr 2026)</div>
-        <p data-i18n="exp_foursys">Data support and analytics for insurance operations: Databricks and Spark pipelines, advanced SQL diagnostics, Power BI reporting and data integration analysis for high volume demand queues.</p>
-      </div>
-      <div class="tl-item">
-        <h3>VITAI · <span data-i18n="exp_vitai_t">Mid-Level Data Analyst</span></h3>
-        <div class="when" data-i18n="exp_vitai_w">June 2024 to present</div>
-        <p data-i18n="exp_vitai">BI and data products for a health technology company: governed KPIs, dashboards for operations and management, and automation that supports care and finance decisions.</p>
-      </div>
-      <div class="tl-item">
-        <h3>ECO Sistemas · <span data-i18n="exp_eco_t">BI Analyst</span></h3>
-        <div class="when" data-i18n="exp_eco_w">Apr 2023 to Apr 2024 (BI Intern, Oct 2022 to Apr 2023)</div>
-        <p data-i18n="exp_eco">Business intelligence delivery: ETL routines, dimensional models and dashboards that moved the company from spreadsheet reporting to governed BI.</p>
-      </div>
-    </div>
-    <div class="two" style="margin-top:10px">
-      <div class="card">
-        <h3 data-i18n="edu_h">Education</h3>
-        <p data-i18n="edu_1">Estácio · Information Systems · completed March 2026</p>
-        <p data-i18n="edu_2">UERJ · Production Engineering · 2023 to present, expected 2030</p>
-      </div>
-      <div class="card">
-        <h3 data-i18n="lang_h">Languages</h3>
-        <p data-i18n="lang_1">Portuguese: native</p>
-        <p data-i18n="lang_2">English: advanced, C1 conversational</p>
-        <p data-i18n="lang_3">Spanish: B1</p>
-      </div>
-    </div>
-  </div>
-</section>
+<section id="experience" class="alt"><div class="wrap reveal"><h2>My path so far<span class="bar"></span></h2>
+<div class="timeline"><div class="tl-item"><h3>FOURSYS · Data Analyst</h3><div class="when">May 2026 to present (Junior Data Analyst, Apr 2024 to Apr 2026)</div><p>This is where I work on insurance data operations every day: Databricks and Spark pipelines, advanced SQL diagnostics, Power BI reporting, data integration analysis and demand queue analytics for a high-volume operation.</p></div><div class="tl-item"><h3>VITAI · BI and Data Analyst</h3><div class="when">June 2024 to present</div><p>Here I build BI and data products for a health technology company: governed KPIs, dashboards for operations and management, and automation that supports care and finance decisions.</p></div><div class="tl-item"><h3>ECO Sistemas · BI Analyst</h3><div class="when">Apr 2023 to Apr 2024 (BI Intern, Oct 2022 to Apr 2023)</div><p>This is where I learned to take reporting out of spreadsheets: ETL routines, dimensional models and dashboards that became governed BI people could rely on.</p></div></div>
+<div class="two" style="margin-top:10px"><div class="card"><h3>Where I studied</h3><p>Estácio · Information Systems · completed March 2026</p><p>UERJ · Production Engineering · 2023 to present, expected 2030</p><p>Research direction: Data Systems and AI in Health · PhD application planned for Fall 2028</p></div>
+<div class="card"><h3>Languages I work in</h3><p>Portuguese: native</p><p>English: advanced, C1 conversational</p><p>Spanish: B1</p></div></div></div></section>
 
-<footer id="contact">
-  <div class="wrap">
-    <div class="links">
-      <a href="https://www.linkedin.com/in/claudio-henrique-dev" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="https://github.com/henriquegamestube-arch" target="_blank" rel="noopener">GitHub</a>
-      <a href="mailto:henrique_dourado@outlook.com.br">henrique_dourado@outlook.com.br</a>
-    </div>
-    <p data-i18n="foot_1">Claudio Henrique Cipriano da Silva · Rio de Janeiro, Brazil · Open to remote roles worldwide and relocation with sponsorship.</p>
-    <p data-i18n="foot_2">Projects use synthetic data. Full implementations are available on request during hiring processes.</p>
-  </div>
-</footer>
+<section id="contact"><div class="wrap reveal"><div class="cta-band">
+<h2>Let's talk</h2><p>If your team needs someone who can own the pipeline, the model and the dashboard, and still prove that the numbers reconcile, let's talk. I am open to remote roles worldwide and to relocation with sponsorship.</p>
+<div class="cta-row"><a class="cta primary" href="mailto:henrique_dourado@outlook.com.br">henrique_dourado@outlook.com.br</a>
+<a class="cta" href="https://www.linkedin.com/in/claudio-henrique-dev" target="_blank" rel="noopener">linkedin.com/in/claudio-henrique-dev</a>
+<a class="cta" href="https://henriquegamestube-arch.github.io/myportifolio/">henriquegamestube-arch.github.io/myportifolio</a></div>
+</div></div></section>
 
+<footer><div class="wrap"><p>Claudio Henrique Cipriano da Silva · Rio de Janeiro, Brazil · Senior Data Engineer and Analytics Engineer</p><p>Projects 01 to 06 run on synthetic data. Projects 07 to 09 describe real work in sanitized form, with no client data. I am happy to present the full implementations during a hiring process.</p></div></footer>
 <script>
-var PT = {
-  nav_about:"Sobre", nav_skills:"Habilidades", nav_projects:"Projetos", nav_experience:"Experiência", nav_contact:"Contato",
-  hero_title:"Analista de Dados e Desenvolvedor ETL",
-  hero_tagline:"5 anos construindo plataformas de dados e produtos de BI com Databricks, Spark e PySpark, SQL avançado, BigQuery, modelagem dimensional, Power BI e Qlik Sense. Rio de Janeiro, Brasil. Aberto a vagas remotas no mundo todo e a relocação com patrocínio.",
-  hero_cta_projects:"Ver os projetos",
-  stat_years:"anos em dados", stat_projects:"estudos de caso avançados", stat_langs:"idiomas: PT, EN, ES", stat_tests:"projetos com evidência de teste",
-  about_h:"Sobre",
-  about_lead:"Trabalho com dados desde 2022, construindo pipelines e produtos de BI em que os times de negócio podem confiar. Meu dia a dia cobre engenharia ETL e ELT, modelagem dimensional, controles de qualidade de dados e dashboards executivos, com foco forte em reconciliação: números que se provam.",
-  about_now_h:"Atuação atual",
-  about_now:"Analista de Dados Pleno na Foursys, apoiando operações de dados de seguros com Databricks, SQL e Power BI. Em paralelo, Analista de Dados Pleno na VITAI, empresa de tecnologia em saúde, construindo BI e automação para operações de saúde.",
-  about_style_h:"Como eu trabalho",
-  about_style:"Todo pipeline sai com controles de qualidade e reconciliação. Todo dashboard nasce de definições governadas. Prefiro modelos simples que escalam, resultados medidos em vez de promessas, e documentação que outro engenheiro consegue assumir sem reunião.",
-  skills_h:"Habilidades",
-  skills_lead:"Stack principal com anos de experiência em produção. As barras mostram a profundidade relativa em cada item.",
-  years:"anos", sk_sql:"SQL avançado", sk_dim:"Modelagem dimensional", sk_dq:"Qualidade de dados", sk_rec:"Reconciliação",
-  proj_h:"Projetos avançados",
-  proj_lead:"Seis estudos de caso com arquitetura, técnicas avançadas, resultados de teste medidos e trechos curtos de código. Todos os projetos rodam com dados sintéticos. As implementações completas ficam privadas e podem ser apresentadas durante processos seletivos.",
-  see_code:"Ver técnicas e trecho de código",
-  excerpt_note:"Trecho parcial para avaliação. Implementação completa disponível sob pedido.",
-  gh_link:"Página do projeto no GitHub",
-  p1_t:"Pipeline Lakehouse Medallion",
-  p1_d:"Arquitetura medallion em padrão de produção para eventos de sinistros, com Databricks, Spark e padrões Delta Lake. Linhas inválidas vão para quarentena com motivos legíveis por máquina, sem descarte silencioso, e seis controles de reconciliação protegem cada execução.",
-  p1_r1:"eventos bronze", p1_r2:"em quarentena", p1_r3:"duplicados removidos", p1_r4:"checks de qualidade aprovados",
-  p1_x1:"Camadas bronze, silver e gold com metadados de ingestão e silver tipada.",
-  p1_x2:"Deduplicação last delivery wins para atualizações de status republicadas.",
-  p1_x3:"Controles de reconciliação: bronze igual a válidos mais quarentena, unicidade na silver, gold conferindo com a silver em linhas e valores.",
-  p2_t:"Analytics de Operações de Seguros",
-  p2_d:"Modelo semântico Power BI para operações de suporte de seguros: volume de demandas, dinâmica de backlog, análise de aging e acompanhamento de SLA sobre um star schema com tabela de datas marcada.",
-  p2_r1:"Star schema com tabela de datas marcada", p2_r2:"Faixas de aging de 0 a 30+ dias", p2_r3:"Medidas de tendência de backlog",
-  p2_x1:"Dinâmica de backlog: abertos menos fechados por período mostra se a fila cresce ou drena.",
-  p2_x2:"Disciplina de contexto de filtro com CALCULATE e conjuntos de status explícitos, corretos sob qualquer slicer.",
-  p2_x3:"Inteligência de tempo: mês até a data, mês anterior e ano contra ano na tabela de datas marcada.",
-  p3_t:"Toolkit de Otimização SQL e Qualidade de Dados",
-  p3_d:"Padrões SQL em padrão de produção exercitados contra um dataset de vendas sintético e propositalmente bagunçado, com asserções em cada resultado. O toolkit prova os padrões e mede o efeito deles.",
-  p3_tag:"Qualidade de dados",
-  p3_r1:"linhas brutas para 1.203 limpas", p3_r2:"clientes conciliados", p3_r3:"Todas as asserções aprovadas",
-  p3_x1:"Deduplicação com ROW_NUMBER e desempate determinístico.",
-  p3_x2:"Reconciliação entre bases CRM e ERP com classificação completa.",
-  p3_x3:"Funções de janela, CTEs recursivas e auditorias de qualidade repetíveis.",
-  p4_t:"ELT BigQuery com Modelagem Orientada a Custo",
-  p4_d:"Pipeline ELT que aterrissa pedidos brutos no BigQuery e constrói um star schema governado com SQL: staging com deduplicação, dimensões conformadas com chaves substitutas, fato particionada e clusterizada, e um mart diário de vendas.",
-  p4_r1:"pedidos brutos", p4_r2:"após o staging", p4_r3:"linhas no mart", p4_r4:"Reconciliação de receita conferiu",
-  p4_x1:"Design físico orientado a custo: fato particionada por order_date e clusterizada por region e channel, para as consultas de BI lerem uma fração pequena da tabela.",
-  p4_x2:"Chaves substitutas geradas em SQL mantêm a fato estreita e os joins rápidos.",
-  p4_x3:"Receita do mart reconciliada com a camada staged em cada execução.",
-  p5_t:"App Qlik Sense de Vendas e Operações",
-  p5_d:"Modelo de aplicativo Qlik Sense para KPIs de vendas e operações: uma tabela fato, dimensões conformadas, calendário mestre gerado em script e tabelas de mapeamento governadas para os rótulos ficarem consistentes em todas as folhas.",
-  p5_tag1:"Modelagem de dados",
-  p5_r1:"Rótulos governados com ApplyMap", p5_r2:"Calendário mestre em script", p5_r3:"Sem chaves sintéticas",
-  p5_x1:"Tabelas de mapeamento traduzem códigos brutos na carga, com fallback Unknown explícito em vez de nulos silenciosos.",
-  p5_x2:"KPIs em set analysis para período atual, período anterior e ano até a data sobre o calendário mestre.",
-  p5_x3:"Chaves de propósito único evitam chaves sintéticas e referências circulares.",
-  p6_t:"Case de BI em Saúde",
-  p6_d:"Framework governado de KPIs para uma operação de saúde, desenhado com privacidade primeiro: indicadores definidos em grão agregado, calculados sobre chaves pseudonimizadas quando há ligação em nível de paciente, e publicados sem identificadores nem texto clínico livre.",
-  p6_tag1:"Modelagem BI", p6_tag2:"Governança de KPIs", p6_tag3:"Privacidade por design",
-  p6_r1:"Acesso, qualidade e finanças em um só quadro", p6_r2:"Publicação só agregada",
-  p6_x1:"Cada KPI tem área responsável, grão, esboço de fórmula e nota de privacidade.",
-  p6_x2:"Retorno em 30 dias calculado sobre chaves pseudonimizadas e publicado só como taxa agregada.",
-  p6_x3:"Completude de documentação só com flags de presença de campos, nunca texto clínico livre.",
-  exp_h:"Experiência",
-  exp_foursys_t:"Analista de Dados Pleno",
-  exp_foursys_w:"Maio de 2026 até o momento (Analista de Dados Júnior, Abr 2024 a Abr 2026)",
-  exp_foursys:"Suporte e analytics de dados para operações de seguros: pipelines Databricks e Spark, diagnósticos em SQL avançado, relatórios Power BI e análise de integração de dados em filas de demandas de alto volume.",
-  exp_vitai_t:"Analista de Dados Pleno",
-  exp_vitai_w:"Junho de 2024 até o momento",
-  exp_vitai:"Produtos de BI e dados para uma empresa de tecnologia em saúde: KPIs governados, dashboards para operações e gestão, e automação que apoia decisões de cuidado e finanças.",
-  exp_eco_t:"Analista de BI",
-  exp_eco_w:"Abr 2023 a Abr 2024 (Estagiário de BI, Out 2022 a Abr 2023)",
-  exp_eco:"Entrega de business intelligence: rotinas ETL, modelos dimensionais e dashboards que tiraram a empresa dos relatórios em planilha para um BI governado.",
-  edu_h:"Formação",
-  edu_1:"Estácio · Sistemas de Informação · concluído em março de 2026",
-  edu_2:"UERJ · Engenharia de Produção · 2023 até o momento, previsão 2030",
-  lang_h:"Idiomas",
-  lang_1:"Português: nativo",
-  lang_2:"Inglês: avançado, C1 conversacional",
-  lang_3:"Espanhol: B1",
-  foot_1:"Claudio Henrique Cipriano da Silva · Rio de Janeiro, Brasil · Aberto a vagas remotas no mundo todo e a relocação com patrocínio.",
-  foot_2:"Os projetos usam dados sintéticos. As implementações completas podem ser apresentadas durante processos seletivos."
-};
-var EN = {};
-var lang = "en";
-document.querySelectorAll("[data-i18n]").forEach(function(el){ EN[el.getAttribute("data-i18n")] = el.textContent; });
-function themeLabel(){
-  var dark = document.documentElement.getAttribute("data-theme") === "dark";
-  if(lang === "pt") return dark ? "Claro" : "Escuro";
-  return dark ? "Light" : "Dark";
-}
-function setLang(l){
-  lang = l;
-  document.documentElement.setAttribute("lang", l === "pt" ? "pt-BR" : "en");
-  document.querySelectorAll("[data-i18n]").forEach(function(el){
-    var k = el.getAttribute("data-i18n");
-    if(k === "theme_light"){ el.textContent = themeLabel(); return; }
-    el.textContent = (l === "pt" && PT[k]) ? PT[k] : (EN[k] || el.textContent);
-  });
-  document.getElementById("btn-en").classList.toggle("active", l === "en");
-  document.getElementById("btn-pt").classList.toggle("active", l === "pt");
-  document.title = l === "pt" ? "Claudio Henrique Cipriano da Silva | Analista de Dados e Desenvolvedor ETL" : "Claudio Henrique Cipriano da Silva | Data Analyst and ETL Developer";
-}
-function toggleTheme(){
-  var cur = document.documentElement.getAttribute("data-theme");
-  document.documentElement.setAttribute("data-theme", cur === "dark" ? "light" : "dark");
-  document.getElementById("btn-theme").textContent = themeLabel();
-}
-var io = new IntersectionObserver(function(entries){
-  entries.forEach(function(e){
-    if(e.isIntersecting){
-      e.target.classList.add("visible");
-      e.target.querySelectorAll(".bar-fill").forEach(function(b){ b.style.width = b.getAttribute("data-w") + "%"; });
-    }
-  });
-},{threshold:0.12});
-document.querySelectorAll(".reveal").forEach(function(el){ io.observe(el); });
-</script>
-</body>
-</html>
+function toggleTheme(){var h=document.documentElement;var d=h.getAttribute("data-theme")==="dark";h.setAttribute("data-theme",d?"light":"dark");document.getElementById("btn-theme").textContent=d?'Dark':'Light';}
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("visible");e.target.querySelectorAll(".bar-fill").forEach(function(b){b.style.width=b.getAttribute("data-w")+"%";});}});},{threshold:0.1});
+document.querySelectorAll(".reveal").forEach(function(el){io.observe(el);});
+</script></body></html>
